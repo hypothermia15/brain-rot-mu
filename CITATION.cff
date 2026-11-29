@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+type: software
+message: "Bu etkileşimli rehberi kullanırsanız lütfen aşağıdaki gibi atıf yapın."
+title: "Brain Rot mu? Dijital Çağda Gençlik"
+authors:
+  - family-names: "Usta"
+    given-names: "Miraç Barış"
+    affiliation: "Ondokuz Mayıs University, Faculty of Medicine, Department of Child and Adolescent Psychiatry"
+    orcid: "https://orcid.org/0000-0002-1573-3165"
+date-released: 2026-11-21
+url: "https://miracbarisusta.com/brain-rot-mu/"
+repository-code: "https://github.com/hypothermia15/brain-rot-mu"
+abstract: "Çocuk ve ergenlerde dijital medya ve ekran kullanımı üzerine etkileşimli rehber ve sunum."
+keywords:
+  - adolescent-health
+  - child-psychiatry
+  - digital-media
+  - screen-time
+  - medical-education
+  - turkish
