@@ -31,3 +31,9 @@
 ## Lisans
 
 © 2026 Miraç Barış Usta. Tüm hakları saklıdır; ayrıntılar için [LICENSE](LICENSE).
+
+---
+
+## About (English)
+
+**Brain Rot mu?** (*Is it brain rot?*) is an interactive Turkish guide to social media, gaming, short video and AI chatbots in children and adolescents, expanded from a lecture of the same name. Its 13 sessions in five parts cover the evidence, specific risks, age limits and school rules, and clinical assessment, each with fictional case questions and notes on practice in Türkiye. Tools include an effect-size converter, a claim-checking deck and a printable media history and family plan worksheet. References were checked against PubMed, Crossref and official sources in November 2026. Created by Assoc. Prof. Miraç Barış Usta (Ondokuz Mayıs University). Live site: [miracbarisusta.com/brain-rot-mu](https://miracbarisusta.com/brain-rot-mu/).
