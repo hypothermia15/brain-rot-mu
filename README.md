@@ -1,3 +1,6 @@
+> [!TIP]
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/brain-rot-mu/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(12 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+
 # Brain Rot mu? Dijital Çağda Gençlik
 
 Çocuk ve ergenlerde sosyal medya, oyun, kısa video ve yapay zekâ sohbet botları üzerine etkileşimli rehber (Doç. Dr. Miraç Barış Usta, Kasım 2026). Aynı adlı ders sunumunun genişletilmiş hâlidir; sunum `sunum/` klasöründe durur.
